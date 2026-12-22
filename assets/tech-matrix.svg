@@ -1,0 +1,80 @@
+<svg width="900" height="214" viewBox="0 0 900 214" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tm1" x1="0" y1="0" x2="216" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a142c"/>
+      <stop offset="100%" stop-color="#060a17"/>
+    </linearGradient>
+    <linearGradient id="tm2" x1="228" y1="0" x2="444" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#110d2a"/>
+      <stop offset="100%" stop-color="#060a17"/>
+    </linearGradient>
+    <linearGradient id="tm3" x1="456" y1="0" x2="672" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#160c29"/>
+      <stop offset="100%" stop-color="#060a17"/>
+    </linearGradient>
+    <linearGradient id="tm4" x1="684" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071923"/>
+      <stop offset="100%" stop-color="#060a17"/>
+    </linearGradient>
+  </defs>
+
+  <!-- COL 1: CORE LANGUAGES & DB -->
+  <g>
+    <rect x="2" y="2" width="213" height="210" rx="16" fill="url(#tm1)" stroke="#22d3ee" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="20" y="2" width="54" height="3" rx="1.5" fill="#22d3ee"/>
+    <text x="20" y="32" fill="#67e8f9" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">LANGUAGES &amp; DB</text>
+    <g font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="13" fill="#cbd5e1">
+      <text x="20" y="62">▸ PHP 8.x &amp; SQL</text>
+      <text x="20" y="88">▸ TypeScript &amp; JS (ES6+)</text>
+      <text x="20" y="114">▸ Python 3.12</text>
+      <text x="20" y="140">▸ HTML5 &amp; Modern CSS3</text>
+      <text x="20" y="166">▸ MySQL &amp; TiDB Cloud</text>
+      <text x="20" y="192" fill="#67e8f9" font-size="11.5" font-family="'JetBrains Mono', Consolas, monospace">Clean • Typed • Fast</text>
+    </g>
+  </g>
+
+  <!-- COL 2: FULLSTACK WEB -->
+  <g>
+    <rect x="229" y="2" width="213" height="210" rx="16" fill="url(#tm2)" stroke="#818cf8" stroke-opacity="0.42" stroke-width="1.2"/>
+    <rect x="247" y="2" width="54" height="3" rx="1.5" fill="#818cf8"/>
+    <text x="247" y="32" fill="#a5b4fc" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">FULLSTACK WEB</text>
+    <g font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="13" fill="#cbd5e1">
+      <text x="247" y="62">▸ Laravel 11/12 &amp; Filament</text>
+      <text x="247" y="88">▸ React &amp; Next.js</text>
+      <text x="247" y="114">▸ Tailwind CSS &amp; Vite</text>
+      <text x="247" y="140">▸ Alpine.js &amp; SPA UX</text>
+      <text x="247" y="166">▸ Node.js, Express, FastAPI</text>
+      <text x="247" y="192" fill="#a5b4fc" font-size="11.5" font-family="'JetBrains Mono', Consolas, monospace">Multi-Role • RBAC</text>
+    </g>
+  </g>
+
+  <!-- COL 3: AI, VISION & AUTOMATION -->
+  <g>
+    <rect x="456" y="2" width="213" height="210" rx="16" fill="url(#tm3)" stroke="#c084fc" stroke-opacity="0.42" stroke-width="1.2"/>
+    <rect x="474" y="2" width="54" height="3" rx="1.5" fill="#c084fc"/>
+    <text x="474" y="32" fill="#e9d5ff" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">AI &amp; AUTOMATION</text>
+    <g font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="13" fill="#cbd5e1">
+      <text x="474" y="62">▸ Google Gemini &amp; Groq AI</text>
+      <text x="474" y="88">▸ Custom MCP Servers</text>
+      <text x="474" y="114">▸ MediaPipe &amp; OpenCV</text>
+      <text x="474" y="140">▸ PyAutoGUI PC Control</text>
+      <text x="474" y="166">▸ WhatsApp Bot (Baileys)</text>
+      <text x="474" y="192" fill="#e9d5ff" font-size="11.5" font-family="'JetBrains Mono', Consolas, monospace">Autonomous Agents</text>
+    </g>
+  </g>
+
+  <!-- COL 4: 3D, MOTION & CLOUD -->
+  <g>
+    <rect x="683" y="2" width="215" height="210" rx="16" fill="url(#tm4)" stroke="#10b981" stroke-opacity="0.42" stroke-width="1.2"/>
+    <rect x="701" y="2" width="54" height="3" rx="1.5" fill="#10b981"/>
+    <text x="701" y="32" fill="#6ee7b7" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">3D, MOTION &amp; OPS</text>
+    <g font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="13" fill="#cbd5e1">
+      <text x="701" y="62">▸ Three.js &amp; WebGL</text>
+      <text x="701" y="88">▸ GSAP &amp; Smooth Motion</text>
+      <text x="701" y="114">▸ Remotion 2.5D/3D Video</text>
+      <text x="701" y="140">▸ Vercel &amp; GitHub Actions</text>
+      <text x="701" y="166">▸ Git, Laragon, VS Code</text>
+      <text x="701" y="192" fill="#6ee7b7" font-size="11.5" font-family="'JetBrains Mono', Consolas, monospace">60fps • Rp0 Cloud</text>
+    </g>
+  </g>
+</svg>

@@ -1,38 +1,25 @@
-<svg width="1200" height="28" viewBox="0 0 1200 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="26" viewBox="0 0 900 26" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="divLine" x1="0" y1="14" x2="1200" y2="14" gradientUnits="userSpaceOnUse">
+    <linearGradient id="dLine" x1="20" y1="13" x2="880" y2="13" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
-      <stop offset="22%" stop-color="#22d3ee" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.9"/>
-      <stop offset="78%" stop-color="#10b981" stop-opacity="0.45"/>
+      <stop offset="25%" stop-color="#22d3ee" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#10b981" stop-opacity="0.5"/>
       <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="pulseBeam" x1="0" y1="14" x2="1200" y2="14" gradientUnits="userSpaceOnUse">
+    <linearGradient id="dPulse" x1="20" y1="13" x2="880" y2="13" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
       <stop offset="50%" stop-color="#67e8f9" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#e879f9" stop-opacity="0"/>
     </linearGradient>
-    <filter id="starGlow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
   <style>
-    .travel {
-      stroke-dasharray: 120 1080;
-      animation: glide 4.8s linear infinite;
-    }
-    @keyframes glide {
-      from { stroke-dashoffset: 1200; }
-      to { stroke-dashoffset: 0; }
-    }
+    .beam { stroke-dasharray: 110 790; animation: move 4.2s linear infinite; }
+    @keyframes move { from { stroke-dashoffset: 900; } to { stroke-dashoffset: 0; } }
   </style>
-  <line x1="40" y1="14" x2="1160" y2="14" stroke="url(#divLine)" stroke-width="1.5"/>
-  <line x1="40" y1="14" x2="1160" y2="14" stroke="url(#pulseBeam)" stroke-width="2.2" class="travel"/>
-  <polygon points="600,6 606,14 600,22 594,14" fill="#22d3ee" filter="url(#starGlow)"/>
-  <circle cx="576" cy="14" r="2" fill="#a855f7" opacity="0.8"/>
-  <circle cx="624" cy="14" r="2" fill="#10b981" opacity="0.8"/>
+  <line x1="20" y1="13" x2="880" y2="13" stroke="url(#dLine)" stroke-width="1.5"/>
+  <line x1="20" y1="13" x2="880" y2="13" stroke="url(#dPulse)" stroke-width="2.4" class="beam"/>
+  <polygon points="450,5 456,13 450,21 444,13" fill="#22d3ee"/>
+  <circle cx="430" cy="13" r="2" fill="#a855f7"/>
+  <circle cx="470" cy="13" r="2" fill="#10b981"/>
 </svg>

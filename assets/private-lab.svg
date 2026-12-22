@@ -1,0 +1,49 @@
+<svg width="900" height="128" viewBox="0 0 900 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="labBg" x1="0" y1="0" x2="900" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1126"/>
+      <stop offset="50%" stop-color="#110d28"/>
+      <stop offset="100%" stop-color="#081422"/>
+    </linearGradient>
+    <linearGradient id="labBd" x1="0" y1="0" x2="900" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="897" height="125" rx="18" fill="url(#labBg)" stroke="url(#labBd)" stroke-width="1.3"/>
+
+  <!-- Top Strip Label -->
+  <text x="24" y="29" fill="#c084fc" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">
+    🔬 PRIVATE R&amp;D LAB &amp; INTERNAL PRODUCTION SYSTEMS
+  </text>
+  <text x="876" y="29" text-anchor="end" fill="#64748b" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="600">
+    LOCAL &amp; CLIENT DEPLOYMENTS
+  </text>
+
+  <!-- 4 Mini Pods -->
+  <!-- Pod 1 -->
+  <rect x="20" y="44" width="205" height="68" rx="12" fill="#060a18" stroke="#22d3ee" stroke-opacity="0.3"/>
+  <text x="34" y="67" fill="#67e8f9" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700">Otak fesaL (MCP Twin)</text>
+  <text x="34" y="86" fill="#94a3b8" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5">Python AI cognitive engine</text>
+  <text x="34" y="101" fill="#64748b" font-family="'JetBrains Mono', Consolas, monospace" font-size="10">Python • MCP • Memory DB</text>
+
+  <!-- Pod 2 -->
+  <rect x="238" y="44" width="205" height="68" rx="12" fill="#060a18" stroke="#a855f7" stroke-opacity="0.35"/>
+  <text x="252" y="67" fill="#d8b4fe" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700">Gesture Vision Control</text>
+  <text x="252" y="86" fill="#94a3b8" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5">Hands-free PC camera tracking</text>
+  <text x="252" y="101" fill="#64748b" font-family="'JetBrains Mono', Consolas, monospace" font-size="10">MediaPipe • OpenCV • AutoGUI</text>
+
+  <!-- Pod 3 -->
+  <rect x="456" y="44" width="205" height="68" rx="12" fill="#060a18" stroke="#10b981" stroke-opacity="0.35"/>
+  <text x="470" y="67" fill="#6ee7b7" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700">3D Code Motion Studio</text>
+  <text x="470" y="86" fill="#94a3b8" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5">Scripted 9:16 coding animations</text>
+  <text x="470" y="101" fill="#64748b" font-family="'JetBrains Mono', Consolas, monospace" font-size="10">Remotion • Three.js • React</text>
+
+  <!-- Pod 4 -->
+  <rect x="674" y="44" width="206" height="68" rx="12" fill="#060a18" stroke="#fbbf24" stroke-opacity="0.35"/>
+  <text x="688" y="67" fill="#fcd34d" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700">Org &amp; Commerce Apps</text>
+  <text x="688" y="86" fill="#94a3b8" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5">E-Voting, Attendance &amp; Stores</text>
+  <text x="688" y="101" fill="#64748b" font-family="'JetBrains Mono', Consolas, monospace" font-size="10">Laravel 12 • Filament • RBAC</text>
+</svg>

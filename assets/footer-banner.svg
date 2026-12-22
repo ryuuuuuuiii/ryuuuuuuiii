@@ -1,57 +1,50 @@
-<svg width="1200" height="148" viewBox="0 0 1200 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="162" viewBox="0 0 900 162" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="fBg" x1="0" y1="0" x2="1200" y2="148" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070b1a"/>
-      <stop offset="50%" stop-color="#0b1126"/>
-      <stop offset="100%" stop-color="#050814"/>
+    <linearGradient id="ftBg" x1="0" y1="0" x2="900" y2="162" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050919"/>
+      <stop offset="50%" stop-color="#0c122b"/>
+      <stop offset="100%" stop-color="#040712"/>
     </linearGradient>
-    <linearGradient id="fBorder" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.2"/>
+    <linearGradient id="ftBorder" x1="0" y1="0" x2="900" y2="162" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.55"/>
       <stop offset="50%" stop-color="#a855f7" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.55"/>
     </linearGradient>
-    <linearGradient id="wave1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22"/>
-      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.26"/>
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0.22"/>
+    <linearGradient id="ftWave" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.24"/>
     </linearGradient>
-    <linearGradient id="fTitle" x1="470" y1="0" x2="730" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="ftName" x1="330" y1="0" x2="570" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#67e8f9"/>
-      <stop offset="50%" stop-color="#c084fc"/>
+      <stop offset="50%" stop-color="#e879f9"/>
       <stop offset="100%" stop-color="#34d399"/>
     </linearGradient>
-    <clipPath id="fClip">
-      <rect x="1.5" y="1.5" width="1197" height="145" rx="18"/>
+    <clipPath id="ftClip">
+      <rect x="1.5" y="1.5" width="897" height="159" rx="20"/>
     </clipPath>
   </defs>
-
   <style>
-    .wave-float { animation: waveMove 7s ease-in-out infinite; }
-    @keyframes waveMove {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-5px); }
-    }
+    .w1 { animation: floatWave 6.5s ease-in-out infinite; }
+    @keyframes floatWave { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
   </style>
+  <g clip-path="url(#ftClip)">
+    <rect width="900" height="162" fill="url(#ftBg)"/>
+    <path class="w1" d="M0 112 C 180 82, 340 142, 510 106 C 680 72, 790 132, 900 98 L 900 162 L 0 162 Z" fill="url(#ftWave)"/>
+    <path d="M0 128 C 220 102, 420 148, 630 120 C 780 98, 840 138, 900 118 L 900 162 L 0 162 Z" fill="#040712" fill-opacity="0.65"/>
 
-  <g clip-path="url(#fClip)">
-    <rect width="1200" height="148" fill="url(#fBg)"/>
-    <!-- Soft Animated Cosmic Waves -->
-    <path class="wave-float" d="M0 104 C 220 74, 420 132, 620 98 C 820 64, 1020 124, 1200 92 L 1200 148 L 0 148 Z" fill="url(#wave1)"/>
-    <path d="M0 120 C 260 96, 480 140, 720 112 C 940 86, 1080 130, 1200 108 L 1200 148 L 0 148 Z" fill="#050814" fill-opacity="0.55"/>
-
-    <!-- Text -->
-    <text x="600" y="56" text-anchor="middle" fill="url(#fTitle)"
-          font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="16" font-weight="700" letter-spacing="2.5">
+    <text x="450" y="52" text-anchor="middle" fill="url(#ftName)"
+          font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="18" font-weight="800" letter-spacing="3">
       ⚡ fesaL  //  @ryuuuuuuiii
     </text>
-    <text x="600" y="88" text-anchor="middle" fill="#cbd5e1"
-          font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="14.5" font-weight="500">
+    <text x="450" y="86" text-anchor="middle" fill="#f1f5f9"
+          font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="15.5" font-weight="600">
       "Ngoding jangan banyak bacot — build, ship, level up."
     </text>
-    <text x="600" y="122" text-anchor="middle" fill="#64748b"
-          font-family="'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="1.4">
-      OPEN FOR FREELANCE  •  WEB &amp; AI COLLABORATION  •  SOUTH KALIMANTAN, INDONESIA
+    <text x="450" y="132" text-anchor="middle" fill="#94a3b8"
+          font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4">
+      FREELANCE &amp; COLLABORATION  •  WEB / AI / 3D  •  SOUTH KALIMANTAN, ID
     </text>
   </g>
-  <rect x="1.5" y="1.5" width="1197" height="145" rx="18" stroke="url(#fBorder)" stroke-width="1.4" fill="none"/>
+  <rect x="1.5" y="1.5" width="897" height="159" rx="20" stroke="url(#ftBorder)" stroke-width="1.5" fill="none"/>
 </svg>
