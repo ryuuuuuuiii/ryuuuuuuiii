@@ -50,23 +50,18 @@
 </div>
 
 <p align="center">
-  <a href="https://ptborneoisland.vercel.app"><img src="./assets/proj-borneo.svg" width="49%" alt="PT Borneo Island — Live Laravel + TiDB App" /></a>
-  <a href="https://t-lpicture.vercel.app"><img src="./assets/proj-tlpicture.svg" width="49%" alt="TLpicture — Live React + Express Gallery" /></a>
+  <a href="https://github.com/ryuuuuuuiii/lekuk"><img src="./assets/proj-lekuk.svg" width="100%" alt="Lekuk — Dynamic Island & Smart Dock Native Windows" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ryuuuuuuiii/nutricek-ai-gemini"><img src="./assets/proj-nutricheck.svg" width="49%" alt="NutriCheck AI — FastAPI + Gemini Vision" /></a>
-  <a href="https://github.com/ryuuuuuuiii/minecraft-ai-builder"><img src="./assets/proj-mcbuilder.svg" width="49%" alt="Minecraft AI Builder" /></a>
+  <a href="https://github.com/ryuuuuuuiii/agy-pulse"><img src="./assets/proj-agypulse.svg" width="49%" alt="AGY Pulse — Native Glassmorphism Telemetry Overlay" /></a>
+  <a href="https://github.com/ryuuuuuuiii/pctraking"><img src="./assets/proj-pctraking.svg" width="49%" alt="pctraking — Expert 120B Voice AI Agent & MCP Server" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ryuuuuuuiii/black-hole-simulator"><img src="./assets/proj-blackhole.svg" width="49%" alt="Black Hole Simulator — WebGL Physics" /></a>
-  <a href="https://github.com/ryuuuuuuiii/BANKAI"><img src="./assets/proj-bankai.svg" width="49%" alt="BANKAI — Anime Web Combat Game" /></a>
+  <a href="https://github.com/ryuuuuuuiii/absensiHIMATI"><img src="./assets/proj-himati.svg" width="49%" alt="Absensi HIMA TI — QR Attendance System" /></a>
+  <a href="https://github.com/ryuuuuuuiii/ptborneoisland"><img src="./assets/proj-borneo.svg" width="49%" alt="PT Borneo Island — Laravel + TiDB Platform" /></a>
 </p>
-
-<div align="center">
-  <img src="./assets/private-lab.svg" alt="Private R&D Lab & Production Systems" width="100%" />
-</div>
 
 <div align="center">
   <img src="./assets/divider.svg" alt="Cosmic Divider" width="100%" />
